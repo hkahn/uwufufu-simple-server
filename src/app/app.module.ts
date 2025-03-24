@@ -13,6 +13,7 @@ import postmarkConfig from 'src/config/postmark.config';
 import { EmailModule } from 'src/core/email/email.module';
 import { EmailTokensModule } from 'src/modules/email-tokens/email-tokens.module';
 import paypalConfig from 'src/config/paypal.config';
+import { HealthModule } from 'src/core/health/health.module';
 
 @Module({
   imports: [
@@ -32,6 +33,7 @@ import paypalConfig from 'src/config/paypal.config';
     RedisModule,
     EmailModule,
     EmailTokensModule,
+    HealthModule,
   ],
   controllers: [AppController],
   providers: [AppService],
